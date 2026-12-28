@@ -5,7 +5,7 @@ export default function Home() {
     <>
       <section className="intro">
         <h1>راهنمای CI/CD</h1>
-        <p>این راهنما مسیر تغییر کد تا انتشار و بازیابی نسخه را توضیح می‌دهد.</p>
+        <p>این راهنما مسیر تغییر کد تا انتشار و بازیابی نسخه را توضیح می‌دهد. تنها پس از موفقیت تست‌ها، نسخه جدید منتشر می‌شود.</p>
       </section>
       <section className="card-grid" aria-label="موضوعات راهنما">
         <InfoCard
